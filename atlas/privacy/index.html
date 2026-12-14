@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Atlas (Offline Translator)</title>
+  <meta name="description" content="Privacy Policy for Atlas (Offline Translator, io.github.devedroy.offline_translator) for Google Play Console.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+      --code-bg: #f1f5f9;
+      --shadow: 0 1px 3px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: #134e4a;
+        --accent-text: #99f6e4;
+        --code-bg: #1e293b;
+        --shadow: 0 1px 3px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 74ch;
+      margin: 0 auto;
+      padding: clamp(1.25rem, 4vw, 3rem) 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .summary-box {
+      background: var(--code-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .summary-box p {
+      margin: 0;
+    }
+
+    nav.toc {
+      margin-bottom: 2rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    nav.toc h2 {
+      margin: 0 0 0.5rem;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      border: none;
+      padding: 0;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.25rem 1.5rem;
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.25rem;
+      line-height: 1.3;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 1.25rem 0 0.4rem;
+      font-size: 1.05rem;
+    }
+
+    p, ul, ol {
+      margin: 0 0 1rem;
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+    }
+
+    li + li {
+      margin-top: 0.4rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 0.15em 0.4em;
+      border-radius: 5px;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+      nav.toc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header>
+        <span class="badge">Privacy Policy</span>
+        <h1>Atlas (Offline Translator)</h1>
+        <p class="meta">
+          Package ID: <code>io.github.devedroy.offline_translator</code> &middot;
+          Effective Date: <time datetime="2026-12-14">December 14, 2026</time>
+        </p>
+      </header>
+
+      <div class="summary-box">
+        <p>
+          <strong>Privacy at a glance:</strong> Atlas is designed for offline travel translation.
+          Text you type, photos you capture or pick, and translations generated in the app are processed
+          <strong>100% on your device</strong> and are never uploaded to our servers.
+        </p>
+      </div>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#data-processed">Information We Process</a></li>
+          <li><a href="#permissions">Device Permissions</a></li>
+          <li><a href="#third-party">Third-Party Services</a></li>
+          <li><a href="#retention">Data Retention &amp; Deletion</a></li>
+          <li><a href="#children">Children's Privacy</a></li>
+          <li><a href="#changes">Changes to This Policy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ol>
+      </nav>
+
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>Atlas</strong> (also listed as <strong>Offline Translator</strong>,
+          package <code>io.github.devedroy.offline_translator</code>), developed by <strong>devedroy</strong>
+          (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), handles information when you use our mobile application.
+        </p>
+        <p>
+          Atlas does not require an account, login, or subscription, and does not display third-party advertisements.
+        </p>
+      </section>
+
+      <section id="data-processed">
+        <h2>2. Information We Process</h2>
+
+        <h3>Text, Photos, and Translations (On-Device Only)</h3>
+        <p>
+          When you enter text, select an image from your photo library, or take a photo with your camera to translate:
+        </p>
+        <ul>
+          <li>Optical Character Recognition (OCR) runs locally on your device using Google ML Kit Text Recognition.</li>
+          <li>Language detection and translation run locally on your device using Gemini Nano (ML Kit GenAI Prompt API).</li>
+          <li>Your text, photos, and translated outputs are <strong>not</strong> sent to, stored on, or shared with any external servers operated by us.</li>
+        </ul>
+
+        <h3>On-Device Model Provisioning</h3>
+        <p>
+          Before going offline, Atlas may check your network status and use Google Play Services / Android AICore
+          to download or verify on-device translation and OCR models. This process only downloads model assets to your device.
+        </p>
+
+        <h3>App Analytics (Firebase Analytics)</h3>
+        <p>
+          Atlas includes <strong>Google Firebase Analytics</strong> to help us understand general app stability and usage.
+          Firebase Analytics may automatically collect aggregated diagnostic and usage information such as:
+        </p>
+        <ul>
+          <li>Basic app lifecycle events (for example, app opens and session duration).</li>
+          <li>Device and operating system metadata (such as device model, OS version, and language/country).</li>
+          <li>An app-instance identifier assigned by Firebase.</li>
+        </ul>
+        <p>
+          Firebase Analytics does <strong>not</strong> receive the text you type, the photos you capture or select, or your translations.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li>
+            <strong>Camera (<code>android.permission.CAMERA</code>):</strong> Requested only if you choose to take a photo
+            of signs, menus, or documents for on-device OCR and translation. Camera frames are processed locally and are not uploaded.
+          </li>
+          <li>
+            <strong>Network State (<code>android.permission.ACCESS_NETWORK_STATE</code>):</strong> Used to check whether
+            an internet connection is available when preparing or downloading on-device AI models.
+          </li>
+          <li>
+            <strong>Photo Picker:</strong> Grants one-time, user-selected access to a specific image you pick for translation,
+            without requiring broad storage access.
+          </li>
+        </ul>
+      </section>
+
+      <section id="third-party">
+        <h2>4. Third-Party Services</h2>
+        <p>
+          We do not sell, rent, or trade your personal information. The app relies on the following Google platform services,
+          which operate under Google's own privacy terms:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Firebase Analytics:</strong> Used for basic app usage and diagnostic telemetry.
+            See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.
+          </li>
+          <li>
+            <strong>Google ML Kit &amp; Android AICore:</strong> Used for on-device text recognition and on-device model provisioning.
+          </li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>
+          Because Atlas does not store your text, photos, or translations on any server, there is no user content retained by us.
+          Transient in-memory data is cleared when you close the app.
+        </p>
+        <p>
+          Analytics data collected by Firebase Analytics is retained according to Google Firebase's standard retention settings.
+          You can stop all collection by uninstalling the app, and you can contact us at
+          <a href="mailto:devedroy.dr@gmail.com">devedroy.dr@gmail.com</a> with any privacy or deletion inquiries.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>6. Children's Privacy</h2>
+        <p>
+          Atlas is not directed to children under the age of 13 (or the minimum age required in your jurisdiction),
+          and we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated
+          effective date at the top.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how Atlas handles data, please contact:
+        </p>
+        <p>
+          <strong>Developer:</strong> devedroy<br>
+          <strong>Email:</strong> <a href="mailto:devedroy.dr@gmail.com">devedroy.dr@gmail.com</a><br>
+          <strong>Repository:</strong> <a href="https://github.com/devedroy/Atlas" target="_blank" rel="noopener noreferrer">github.com/devedroy/Atlas</a>
+        </p>
+      </section>
+
+      <footer>
+        <span>Atlas &middot; Offline Translator</span>
+        <span>Last updated: December 14, 2026</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
